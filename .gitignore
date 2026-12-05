@@ -6,3 +6,10 @@ build/
 *.jar
 *.war
 .DS_Store
+
+#Python
+.venv/
+__pycache__/
+*.pyc
+runs/
+*.db
