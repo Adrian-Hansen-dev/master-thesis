@@ -2,7 +2,7 @@ services:
   java8-test:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: java8-baseline.Dockerfile
     image: java8-test-runner:latest
     working_dir: /workspace
     volumes:
