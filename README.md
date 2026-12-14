@@ -1,38 +1,50 @@
 # Hybrid Migration Pipeline
 
-1. Loads any legacy Java 8 project into an isolated container and validates baseline assumptions:
-   1. **Build Check:** Compiles the project.
-   2. **Test Check:** Runs the test suite.
+Automated pipeline for benchmarking rule-based, LLM agent, and hybrid Java 8 to Java 21 Maven repository migrations. Each stage executes inside its own standardized Docker container (`docker/*.Dockerfile`) for reproducible, isolated runs.
 
 ---
 
 ## Pipeline Usage
 
 ```bash
-# Run baseline checks on test dataset (clones test repo in container & runs tests)
-./run-java8.sh
-# or explicitly:
-./run-java8.sh dataset/test.csv
+# Run baseline checks on test dataset (default: dataset/test.csv)
+python3 -m pipeline.run_dataset
 
-# Run baseline checks on full dataset (processes all repos in dataset.csv)
-./run-java8.sh dataset/dataset.csv
+# Run baseline checks on full dataset
+python3 -m pipeline.run_dataset dataset/dataset.csv
 
-# Build the container image before pipeline execution
-./run-java8.sh build
+# Run pipeline for a single repository
+python3 -m pipeline.run_repo owner/repo <commit_sha>
+
+# (Optional) Pre-build or rebuild all stage Docker images
+python3 -m pipeline.build_images
 ```
+
+> **Note:** Stage Docker images are built automatically from `docker/*.Dockerfile` on first use if not already present in the local Docker cache. Run `python3 -m pipeline.build_images` whenever you modify a Dockerfile.
 
 ---
 
-## Exit Codes (Pipeline Branching)
+## Stage Statuses
 
-| Exit Code | Meaning | Workflow Decision |
+| Status | Meaning |
+|---|---|
+| `OK` | Stage completed successfully (baseline compiled and all tests passed). |
+| `ERROR` | Workspace error, missing `pom.xml`, compilation error, or unexpected container failure. |
+| `FAIL` | Project compiled, but one or more tests failed. |
+| `TIMEOUT` | Stage exceeded `timeout_s` (default `600s`) and its container was terminated. |
+
+---
+
+## CLI Exit Codes
+
+| Code | Scope | Meaning |
 |---|---|---|
-| `0` | **`BASELINE_OK`** | Project compiled and all tests passed. Proceed to migration step. |
-| `1` | **`BUILD_FAILED`** | Compilation error. Abort or trigger compilation error handler. |
-| `2` | **`TESTS_FAILED`** | Unit test failure. Baseline assumption violated (tests must be green). |
-| `3` | **`CONFIG_ERROR`** | Missing directory or missing `pom.xml`. |
+| `0` | All CLI scripts | Success (`StageStatus.OK` for all processed repositories, or empty dataset CSV in `run_dataset`). |
+| `1` | `run_dataset`, `run_repo` | One or more repositories did not finish with `StageStatus.OK` (`ERROR`, `FAIL`, or `TIMEOUT`). |
+| `2` | All CLI scripts | Invalid CLI arguments (returned automatically by `argparse`). |
+| `3` | `run_dataset` | Dataset CSV file was not found at the given path. |
 
 ---
 
 ## Dataset
-**Dataset source:**  [AmazonScience/migration-bench-java-selected](https://huggingface.co/datasets/AmazonScience/migration-bench-java-selected)
+**Dataset source:** [AmazonScience/migration-bench-java-selected](https://huggingface.co/datasets/AmazonScience/migration-bench-java-selected)
