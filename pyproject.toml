@@ -1,7 +1,7 @@
 [project]
-name = "master-thesis"
+name = "master-thesis-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "Automated pipeline for benchmarking rule-based, LLM agent, and hybrid Java 8 to Java 21 Maven repository migrations."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
