@@ -5,6 +5,7 @@ from pathlib import Path
 from core.types import Stage, StageContext, StageResult, StageStatus
 from core.workspace import cleanup_workspace, prepare_workspace
 from stages.baseline import BaselineStage
+from stages.openrewrite import OpenRewriteStage
 
 
 def execute_and_record(stage: Stage, ctx: StageContext) -> StageResult:
@@ -43,12 +44,16 @@ def run_repo(
             artifacts_dir=artifacts_dir,
         )
 
-        # Baseline verification (Java 8 build + tests)
+        # 1. Baseline verification (Java 8 build + tests)
         baseline_res = execute_and_record(BaselineStage(), ctx)
         if baseline_res.status != StageStatus.OK:
             return baseline_res.status
 
-        # Next stages (OpenRewrite, Agent loops, ...) will follow here
+        # 2. Rule-based modernization (OpenRewrite)
+        openrewrite_res = execute_and_record(OpenRewriteStage(), ctx)
+        if openrewrite_res.status != StageStatus.OK:
+            return openrewrite_res.status
+
         return StageStatus.OK
     finally:
         if not keep_repo:

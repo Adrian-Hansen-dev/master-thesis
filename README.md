@@ -7,10 +7,10 @@ Automated pipeline for benchmarking rule-based, LLM agent, and hybrid Java 8 to 
 ## Pipeline Usage
 
 ```bash
-# Run baseline checks on test dataset (default: dataset/test.csv)
+# Run pipeline on test dataset (default: dataset/test.csv)
 python3 -m pipeline.run_dataset
 
-# Run baseline checks on full dataset
+# Run pipeline on full dataset
 python3 -m pipeline.run_dataset dataset/dataset.csv
 
 # Run pipeline for a single repository
@@ -28,8 +28,8 @@ python3 -m pipeline.build_images
 
 | Status | Meaning |
 |---|---|
-| `OK` | Stage completed successfully (baseline compiled and all tests passed). |
-| `ERROR` | Workspace error, missing `pom.xml`, compilation error, or unexpected container failure. |
+| `OK` | Stage completed successfully |
+| `ERROR` | Workspace error, missing `pom.xml`, compilation/plugin error, or unexpected container failure. |
 | `FAIL` | Project compiled, but one or more tests failed. |
 | `TIMEOUT` | Stage exceeded `timeout_s` (default `600s`) and its container was terminated. |
 

@@ -2,9 +2,11 @@ import argparse
 
 from core.docker import build_image, ensure_image
 from stages.baseline import BASELINE_IMAGE
+from stages.openrewrite import OPENREWRITE_IMAGE
 
 STAGE_IMAGES = (
     BASELINE_IMAGE,
+    OPENREWRITE_IMAGE,
 )
 
 
