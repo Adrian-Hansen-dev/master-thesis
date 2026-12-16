@@ -21,9 +21,11 @@ Nutze ausschließlich folgende Elemente:
 
 ## 3. Verfügbare Milestones
 Wähle automatisch den inhaltlich passendsten Milestone aus dieser Liste – außer ich gebe dir im Prompt explizit einen anderen vor:
-- `[Milestone 1 hier eintragen]`
-- `[Milestone 2 hier eintragen]`
-- `[Milestone 3 hier eintragen]`
+- `Pre Project`
+- `Environment & Benchmark Setup`
+- `Pipeline implementieren`
+- `Benchmark messen`
+- `Ergebnisse analysieren & visualisieren`
 
 *(Falls kein Milestone aus der Liste passt, frage kurz nach, bevor du das Issue erstellst.)*
 
