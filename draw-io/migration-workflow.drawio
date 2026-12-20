@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="7rqFXPEgKvxRBGHNw-IW">
-    <mxGraphModel dx="3226" dy="2133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2612" dy="1757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -172,7 +172,7 @@
         <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-3" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;b&gt;LLM-Gateway&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="640" y="410" as="geometry" />
         </mxCell>
-        <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-5" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;b&gt;Local Hosted LLM&lt;/b&gt;" vertex="1">
+        <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-5" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;b&gt;Local Hosted LLM /&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;Gemietete GPU&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="170" x="840" y="450" as="geometry" />
         </mxCell>
         <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;b&gt;Generative API - Severless&lt;/b&gt;&lt;div&gt;(Scaleway)&lt;/div&gt;" vertex="1">
