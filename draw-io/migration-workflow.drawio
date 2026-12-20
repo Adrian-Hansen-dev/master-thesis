@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="7rqFXPEgKvxRBGHNw-IW">
-    <mxGraphModel dx="3178" dy="2219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2405" dy="1629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -54,13 +54,13 @@
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-6" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;" value="&lt;b&gt;Legacy Java 8 Maven project&lt;/b&gt;&lt;div&gt;(Docker Container)&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="150" x="325" y="-10" as="geometry" />
         </mxCell>
-        <mxCell id="DilvRT2NRxJWSvRKH2Zs-23" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" target="DilvRT2NRxJWSvRKH2Zs-22" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-25" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="DilvRT2NRxJWSvRKH2Zs-28">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="390" y="520" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-4" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ar5Cn0i3Y2YSuzl_km9x-3" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-7" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;b&gt;Agent Loop - Fixing Compiler Errors&lt;/b&gt;&lt;div&gt;(OpenCode)&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="156" x="414" y="410" as="geometry" />
@@ -69,7 +69,7 @@
           <mxGeometry height="50" width="280" x="-20" y="-200" as="geometry" />
         </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-22" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Collect Agent Metrics&lt;/b&gt;&lt;div&gt;&lt;div&gt;(Langfuse)&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="152" x="628" y="470" as="geometry" />
+          <mxGeometry height="60" width="152" y="-60" as="geometry" />
         </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-24" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=21;align=left;" value="&lt;h2 style=&quot;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Assumptions:&amp;nbsp;&lt;/b&gt;&lt;/h2&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Legacy project:&lt;/li&gt;&lt;ul&gt;&lt;li&gt;compiles successfully&lt;/li&gt;&lt;li&gt;test are all green&lt;/li&gt;&lt;li&gt;X% test coverage&amp;nbsp;&lt;/li&gt;&lt;li&gt;has documented static code analysis (code smells)&lt;/li&gt;&lt;/ul&gt;&lt;li&gt;Agent Setup uses open weight model with the following requirements:&lt;/li&gt;&lt;ul&gt;&lt;li&gt;Model are runnable on a relatively simple onPrem setup&lt;/li&gt;&lt;/ul&gt;&lt;li&gt;files in /test folder are only readable for the AI agent&lt;/li&gt;&lt;li&gt;AI agents have a predefined prompt&amp;nbsp;&lt;/li&gt;&lt;li&gt;AI agents get a filtered error log&amp;nbsp;&lt;/li&gt;&lt;li&gt;Does Agent remeber previous converations?&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="310" width="340" x="870" y="-50" as="geometry" />
@@ -109,9 +109,6 @@
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="315" y="490" as="geometry" />
         </mxCell>
-        <mxCell id="DilvRT2NRxJWSvRKH2Zs-33" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" target="DilvRT2NRxJWSvRKH2Zs-22">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-42" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="DilvRT2NRxJWSvRKH2Zs-41">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -126,27 +123,8 @@
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-41" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="260" y="700" as="geometry" />
         </mxCell>
-        <mxCell id="DilvRT2NRxJWSvRKH2Zs-49" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;">
-          <mxGeometry relative="1" x="-0.4519" as="geometry">
-            <Array as="points">
-              <mxPoint x="126" y="340" />
-            </Array>
-            <mxPoint x="340" y="340" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Mm51JgphjmH6hUP8nd8U-3" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="126" y="550" />
-            </Array>
-            <mxPoint x="310" y="550" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Mm51JgphjmH6hUP8nd8U-6" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="DilvRT2NRxJWSvRKH2Zs-4">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-45" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;b&gt;Collect Workflow Metrics&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;(Shell Script)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="152" x="50" y="240" as="geometry" />
+          <mxGeometry height="60" width="152" y="-140" as="geometry" />
         </mxCell>
         <mxCell id="DilvRT2NRxJWSvRKH2Zs-50" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;" value="&lt;b&gt;Migrated Java 21 Maven project&lt;/b&gt;&lt;div&gt;(Docker Container)&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="178" x="186" y="780" as="geometry" />
@@ -171,8 +149,8 @@
         <mxCell id="Mm51JgphjmH6hUP8nd8U-8" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;div&gt;&lt;b&gt;Baseline Test&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(Shell Script)&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="170" x="315" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="Mm51JgphjmH6hUP8nd8U-10" edge="1" parent="1" source="DilvRT2NRxJWSvRKH2Zs-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=-5;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="DilvRT2NRxJWSvRKH2Zs-50">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="Ar5Cn0i3Y2YSuzl_km9x-3" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="LLM-Gateway" vertex="1">
+          <mxGeometry height="60" width="120" x="668" y="410" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
